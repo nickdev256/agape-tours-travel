@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#ffffff;
+  overflow-x:hidden;
+  font-family:'Montserrat',sans-serif;
+}
+
+#root{
+  width:100%;
+  min-height:100vh;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+button{
+  cursor:pointer;
+  transition:.3s ease;
+  font-family:inherit;
+}
+
+button:hover{
+  transform:translateY(-2px);
+}
+
+section{
+  width:100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+  margin:0;
+  line-height:1.2;
+  font-weight:inherit;
+}
+
+p{
+  margin:0;
+  line-height:1.7;
+}
+
+img{
+  display:block;
+  max-width:100%;
+}
+
+ul,
+ol{
+  list-style:none;
+}
+
+input,
+textarea,
+select{
+  font-family:inherit;
+  outline:none;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+  width:10px;
+}
+
+::-webkit-scrollbar-track{
+  background:#eee;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#138808;
+  border-radius:50px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background:#0f6f06;
+}

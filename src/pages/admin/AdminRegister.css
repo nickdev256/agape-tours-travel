@@ -1,0 +1,507 @@
+/* ============================================================
+   AGAPE TOURS & TRAVELS — CMS REGISTRATION
+   ============================================================ */
+
+.cms-register-page,
+.cms-register-page * {
+  box-sizing: border-box;
+}
+
+.cms-register-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
+  overflow-x: clip;
+  background: #f4f6ef;
+  color: #173026;
+  font-family: inherit;
+}
+
+.cms-register-shell {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* LEFT PANEL */
+
+.cms-register-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+  padding:
+    clamp(28px, 5vw, 76px)
+    clamp(26px, 5vw, 76px);
+  color: #fff;
+  background:
+    radial-gradient(
+      circle at 78% 18%,
+      rgba(179, 211, 116, 0.24),
+      transparent 32%
+    ),
+    linear-gradient(
+      145deg,
+      #173e2e 0%,
+      #0b261d 58%,
+      #071c15 100%
+    );
+}
+
+.cms-register-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  width: fit-content;
+  color: #fff;
+  text-decoration: none;
+  font-size: clamp(0.68rem, 1vw, 0.82rem);
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+}
+
+.cms-register-brand-mark {
+  display: grid;
+  flex: 0 0 39px;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  color: #d7e99b;
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+}
+
+.cms-register-intro-copy {
+  width: 100%;
+  max-width: 570px;
+  padding-block: clamp(48px, 8vh, 100px);
+}
+
+.cms-register-eyebrow,
+.cms-register-kicker {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  line-height: 1.5;
+}
+
+.cms-register-eyebrow {
+  color: #c5df86;
+}
+
+.cms-register-intro-copy h1 {
+  margin: 21px 0;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: clamp(2.7rem, 5vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+
+.cms-register-intro-copy p {
+  max-width: 420px;
+  margin: 0;
+  color: #d5e0d6;
+  font-size: clamp(0.92rem, 1.3vw, 1rem);
+  line-height: 1.8;
+}
+
+.cms-register-intro-footer {
+  color: #adc7ad;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+}
+
+/* RIGHT PANEL */
+
+.cms-register-panel {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding:
+    clamp(32px, 5vw, 76px)
+    clamp(24px, 5vw, 76px);
+}
+
+.cms-register-card {
+  width: min(100%, 440px);
+  min-width: 0;
+  margin-inline: auto;
+}
+
+.cms-register-icon {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background: #e6edda;
+  color: #315a37;
+  font-size: 1.15rem;
+}
+
+.cms-register-kicker {
+  margin: 26px 0 0;
+  color: #628442;
+}
+
+.cms-register-card h2 {
+  margin: 10px 0 8px;
+  color: #173026;
+  font-family: Georgia, serif;
+  font-size: clamp(1.85rem, 3vw, 2.7rem);
+  font-weight: 400;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.cms-register-description {
+  margin: 0 0 28px;
+  color: #6c786e;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.cms-register-card form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.cms-register-card label {
+  margin-bottom: 8px;
+  color: #263d30;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.cms-register-card input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 50px;
+  margin: 0 0 19px;
+  padding: 0 15px;
+  border: 1px solid #d6dfd2;
+  border-radius: 11px;
+  outline: none;
+  background: #fff;
+  color: #173026;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.cms-register-card input::placeholder {
+  color: #88968a;
+  opacity: 1;
+}
+
+.cms-register-card input:focus {
+  border-color: #598347;
+  box-shadow: 0 0 0 3px rgba(89, 131, 71, 0.14);
+}
+
+.cms-register-password {
+  position: relative;
+  width: 100%;
+}
+
+.cms-register-password input {
+  padding-right: 52px;
+}
+
+.cms-register-visibility {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 45px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #607363;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cms-register-visibility:focus-visible,
+.cms-register-resend:focus-visible,
+.cms-register-submit:focus-visible,
+.cms-register-back:focus-visible,
+.cms-register-brand:focus-visible,
+.cms-register-login a:focus-visible {
+  outline: 3px solid #79a661;
+  outline-offset: 3px;
+}
+
+.cms-register-error,
+.cms-register-success {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  font-size: 0.87rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.cms-register-error {
+  background: #fff0ed;
+  color: #9b3025;
+}
+
+.cms-register-success {
+  background: #e6f2e5;
+  color: #265d35;
+}
+
+.cms-register-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  width: 100%;
+  min-height: 54px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 11px;
+  background: #244e35;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.cms-register-submit:hover:not(:disabled) {
+  background: #183a28;
+  transform: translateY(-1px);
+}
+
+.cms-register-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.cms-register-finish {
+  text-decoration: none;
+}
+
+.cms-register-login {
+  margin: 25px 0 0;
+  color: #68776b;
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.cms-register-login a,
+.cms-register-back {
+  color: #315b39;
+  font-weight: 700;
+}
+
+.cms-register-back {
+  display: block;
+  width: fit-content;
+  margin: 32px auto 0;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+/* OTP STEP */
+
+.cms-register-card input.cms-register-otp {
+  height: 58px;
+  text-align: center;
+  font-size: clamp(1.2rem, 4vw, 1.6rem);
+  font-weight: 700;
+  letter-spacing: 0.35em;
+  font-variant-numeric: tabular-nums;
+}
+
+.cms-register-resend {
+  display: block;
+  min-height: 44px;
+  margin: 14px auto 0;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #315b39;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cms-register-resend:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+/* MEDIUM DESKTOP / TABLET */
+
+@media (max-width: 1000px) {
+  .cms-register-intro {
+    padding: 36px;
+  }
+
+  .cms-register-panel {
+    padding: 36px;
+  }
+}
+
+@media (max-width: 800px) {
+  .cms-register-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cms-register-intro {
+    min-height: 215px;
+    padding: 26px clamp(20px, 5vw, 40px);
+  }
+
+  .cms-register-intro-copy {
+    padding: 30px 0 0;
+  }
+
+  .cms-register-intro-copy h1 {
+    margin: 12px 0 0;
+    font-size: clamp(2rem, 6vw, 2.7rem);
+  }
+
+  .cms-register-intro-copy p,
+  .cms-register-intro-footer {
+    display: none;
+  }
+
+  .cms-register-panel {
+    padding: 42px 24px 70px;
+  }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 480px) {
+  .cms-register-intro {
+    min-height: 190px;
+    padding:
+      max(20px, env(safe-area-inset-top))
+      max(18px, env(safe-area-inset-right))
+      24px
+      max(18px, env(safe-area-inset-left));
+  }
+
+  .cms-register-brand {
+    gap: 9px;
+    font-size: 0.66rem;
+    letter-spacing: 0.07em;
+  }
+
+  .cms-register-brand-mark {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+    font-size: 1.2rem;
+  }
+
+  .cms-register-intro-copy {
+    padding-top: 24px;
+  }
+
+  .cms-register-intro-copy h1 {
+    font-size: clamp(1.85rem, 8vw, 2.4rem);
+  }
+
+  .cms-register-eyebrow {
+    font-size: 0.59rem;
+    letter-spacing: 0.12em;
+  }
+
+  .cms-register-panel {
+    padding:
+      36px
+      max(18px, env(safe-area-inset-right))
+      max(48px, env(safe-area-inset-bottom))
+      max(18px, env(safe-area-inset-left));
+  }
+
+  .cms-register-card h2 {
+    font-size: 2rem;
+  }
+
+  .cms-register-description {
+    margin-bottom: 24px;
+  }
+}
+
+/* VERY NARROW SCREENS */
+
+@media (max-width: 350px) {
+  .cms-register-intro {
+    min-height: 175px;
+  }
+
+  .cms-register-brand {
+    font-size: 0.6rem;
+  }
+
+  .cms-register-intro-copy h1 {
+    font-size: 1.75rem;
+  }
+
+  .cms-register-panel {
+    padding-inline: 15px;
+  }
+
+  .cms-register-card h2 {
+    font-size: 1.75rem;
+  }
+
+  .cms-register-card input.cms-register-otp {
+    letter-spacing: 0.2em;
+  }
+}
+
+/* SHORT SCREENS / LANDSCAPE PHONES */
+
+@media (max-height: 600px) and (min-width: 801px) {
+  .cms-register-intro,
+  .cms-register-panel {
+    padding-block: 28px;
+  }
+
+  .cms-register-intro-copy {
+    padding-block: 30px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .cms-register-submit {
+    transition: none;
+  }
+
+  .cms-register-submit:hover:not(:disabled) {
+    transform: none;
+  }
+}

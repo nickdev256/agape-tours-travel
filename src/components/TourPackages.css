@@ -1,0 +1,1362 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Great+Vibes&display=swap');
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+.tour-packages,
+.tour-packages * {
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MAIN SECTION
+========================================================= */
+
+.tour-packages {
+  position: relative;
+
+  width: 100%;
+
+  padding: 65px 5% 75px;
+
+  background:
+    #faf8f1;
+
+  overflow: hidden;
+
+  font-family: "Montserrat", sans-serif;
+}
+
+
+/* =========================================================
+   DECORATIVE TOP LEFT LEAF
+========================================================= */
+
+.packages-leaf-left {
+  position: absolute;
+
+  top: -28px;
+  left: -28px;
+
+  width: 135px;
+  height: 135px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #328b22,
+      #8ac84b
+    );
+
+  border-radius:
+    8px 75px 8px 75px;
+
+  transform:
+    rotate(-22deg);
+
+  opacity: 0.95;
+
+  z-index: 0;
+}
+
+
+/* Leaf vein */
+
+.packages-leaf-left::before {
+  content: "";
+
+  position: absolute;
+
+  width: 2px;
+  height: 115px;
+
+  background:
+    rgba(255,255,255,0.25);
+
+  left: 68px;
+  top: 12px;
+
+  transform: rotate(28deg);
+}
+
+
+/* Leaf secondary veins */
+
+.packages-leaf-left::after {
+  content: "";
+
+  position: absolute;
+
+  width: 75px;
+  height: 55px;
+
+  left: 18px;
+  top: 40px;
+
+  border-top:
+    2px solid rgba(255,255,255,0.22);
+
+  border-radius: 50%;
+
+  transform: rotate(20deg);
+}
+
+
+/* =========================================================
+   TOP RIGHT DOT PATTERN
+========================================================= */
+
+.packages-dots {
+  position: absolute;
+
+  top: 0;
+  right: 0;
+
+  width: 190px;
+  height: 180px;
+
+  opacity: 0.65;
+
+  background-image:
+    radial-gradient(
+      #e7bd57 1.7px,
+      transparent 1.7px
+    );
+
+  background-size: 17px 17px;
+
+  mask-image:
+    linear-gradient(
+      to bottom left,
+      black 0%,
+      transparent 90%
+    );
+
+  -webkit-mask-image:
+    linear-gradient(
+      to bottom left,
+      black 0%,
+      transparent 90%
+    );
+
+  z-index: 0;
+}
+
+
+/* =========================================================
+   BOTTOM DECORATIVE LINES
+========================================================= */
+
+.packages-bottom-lines {
+  position: absolute;
+
+  bottom: -20px;
+  left: -35px;
+
+  width: 250px;
+  height: 160px;
+
+  z-index: 0;
+
+  transform: rotate(-8deg);
+}
+
+
+.packages-bottom-lines span {
+  position: absolute;
+
+  left: 0;
+
+  width: 210px;
+
+  height: 70px;
+
+  border-top:
+    1.5px solid rgba(118, 177, 69, 0.22);
+
+  border-radius: 50%;
+}
+
+
+.packages-bottom-lines span:nth-child(1) {
+  top: 20px;
+}
+
+
+.packages-bottom-lines span:nth-child(2) {
+  top: 42px;
+  left: -15px;
+}
+
+
+.packages-bottom-lines span:nth-child(3) {
+  top: 64px;
+  left: -30px;
+}
+
+
+.packages-bottom-lines span:nth-child(4) {
+  top: 86px;
+  left: -45px;
+}
+
+
+/* =========================================================
+   BOTTOM RIGHT GREEN DECORATION
+========================================================= */
+
+.packages-bottom-leaves {
+  position: absolute;
+
+  right: -80px;
+  bottom: -100px;
+
+  width: 260px;
+  height: 190px;
+
+  opacity: 0.3;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      #7dbf38 0%,
+      #9dcc55 28%,
+      transparent 70%
+    );
+
+  filter: blur(7px);
+
+  border-radius: 50%;
+
+  z-index: 0;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.packages-header {
+  position: relative;
+
+  z-index: 2;
+
+  text-align: center;
+
+  max-width: 950px;
+
+  margin:
+    0 auto 34px;
+}
+
+
+/* Script heading */
+
+.packages-script {
+  display: inline-block;
+
+  position: relative;
+
+  margin-bottom: 5px;
+
+  font-family:
+    "Great Vibes",
+    cursive;
+
+  font-size: 2.6rem;
+
+  line-height: 1;
+
+  color: #d69a16;
+}
+
+
+/* Green brush line beneath script */
+
+.packages-script::after {
+  content: "";
+
+  position: absolute;
+
+  width: 125px;
+  height: 3px;
+
+  right: -85px;
+  bottom: -5px;
+
+  background:
+    rgba(116, 176, 72, 0.35);
+
+  border-radius: 50%;
+}
+
+
+/* =========================================================
+   MAIN TITLE
+========================================================= */
+
+.packages-header h2 {
+  margin: 0;
+
+  font-family:
+    "Montserrat",
+    sans-serif;
+
+  font-size:
+    clamp(3.2rem, 5.2vw, 5.1rem);
+
+  font-weight: 900;
+
+  line-height: 1;
+
+  letter-spacing: -3px;
+
+  color: #15151a;
+}
+
+
+.packages-header h2 span {
+  color: #087d20;
+}
+
+
+/* =========================================================
+   HEADER DESCRIPTION
+========================================================= */
+
+.packages-header p {
+  margin:
+    20px auto 0;
+
+  max-width: 680px;
+
+  font-family:
+    "Montserrat",
+    sans-serif;
+
+  font-size: 1.05rem;
+
+  font-weight: 400;
+
+  line-height: 1.55;
+
+  color: #626262;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.packages-divider {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 18px;
+
+  margin-top: 20px;
+}
+
+
+.packages-divider span {
+  display: block;
+
+  width: 92px;
+
+  height: 2px;
+
+  background:
+    #58af35;
+}
+
+
+.packages-divider svg {
+  color: #087d20;
+
+  font-size: 1.15rem;
+}
+
+
+/* =========================================================
+   CARD GRID
+========================================================= */
+
+.packages-grid {
+  position: relative;
+
+  z-index: 3;
+
+  width: 100%;
+
+  max-width: 1320px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.package-card {
+  position: relative;
+
+  width: 100%;
+
+  background: white;
+
+  border-radius: 19px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.08);
+
+  border-bottom:
+    4px solid #118b20;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+
+.package-card.blue {
+  border-bottom-color:
+    #2784bd;
+}
+
+
+.package-card.gold {
+  border-bottom-color:
+    #e4ae18;
+}
+
+
+.package-card:hover {
+  transform:
+    translateY(-8px);
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.13);
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.package-image {
+  position: relative;
+
+  width: 100%;
+
+  height: 275px;
+
+  overflow: hidden;
+}
+
+
+.package-image img {
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  transition:
+    transform 0.7s ease;
+}
+
+
+.package-card:hover
+.package-image img {
+  transform:
+    scale(1.06);
+}
+
+
+/* Image subtle overlay */
+
+.image-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.02),
+      rgba(0,0,0,0.12)
+    );
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   DAYS BADGE
+========================================================= */
+
+.days-badge {
+  position: absolute;
+
+  top: 20px;
+  left: 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding:
+    11px 17px;
+
+  border-radius:
+    999px;
+
+  background:
+    rgba(255,255,255,0.97);
+
+  box-shadow:
+    0 7px 18px rgba(0,0,0,0.13);
+
+  z-index: 5;
+}
+
+
+.days-badge svg {
+  color:
+    #118b20;
+
+  font-size:
+    0.85rem;
+}
+
+
+.days-badge span {
+  color:
+    #118b20;
+
+  font-size:
+    0.85rem;
+
+  font-weight:
+    800;
+}
+
+
+/* =========================================================
+   CARD BODY
+========================================================= */
+
+.package-body {
+  position: relative;
+
+  padding:
+    48px 25px 22px;
+
+  text-align:
+    center;
+
+  background:
+    #ffffff;
+}
+
+
+/* =========================================================
+   FLOATING ICON
+========================================================= */
+
+.package-icon {
+  position: absolute;
+
+  top: -38px;
+
+  left: 50%;
+
+  transform:
+    translateX(-50%);
+
+  width: 72px;
+  height: 72px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    #159126;
+
+  color:
+    white;
+
+  border:
+    6px solid white;
+
+  font-size:
+    1.45rem;
+
+  box-shadow:
+    0 6px 18px rgba(0,0,0,0.16);
+
+  transition:
+    transform 0.3s ease;
+}
+
+
+.package-card.blue
+.package-icon {
+  background:
+    #159126;
+}
+
+
+.package-card.gold
+.package-icon {
+  background:
+    #159126;
+}
+
+
+.package-card:hover
+.package-icon {
+  transform:
+    translateX(-50%)
+    scale(1.07);
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.package-body h3 {
+  margin: 0;
+
+  color:
+    #181820;
+
+  font-family:
+    "Montserrat",
+    sans-serif;
+
+  font-size:
+    1.7rem;
+
+  font-weight:
+    800;
+
+  line-height:
+    1.15;
+}
+
+
+/* =========================================================
+   TITLE LINE
+========================================================= */
+
+.title-line {
+  width: 62px;
+
+  height: 2px;
+
+  margin:
+    14px auto 17px;
+
+  background:
+    #58b83b;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.package-body p {
+  min-height:
+    47px;
+
+  max-width:
+    360px;
+
+  margin:
+    0 auto;
+
+  color:
+    #555;
+
+  font-size:
+    0.88rem;
+
+  font-weight:
+    400;
+
+  line-height:
+    1.55;
+}
+
+
+/* =========================================================
+   CARD DIVIDER
+========================================================= */
+
+.card-divider {
+  width:
+    100%;
+
+  height:
+    1px;
+
+  margin:
+    17px 0 14px;
+
+  background:
+    #e8e8e8;
+}
+
+
+/* =========================================================
+   CARD FOOTER
+========================================================= */
+
+.package-footer {
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    space-between;
+
+  gap:
+    12px;
+
+  text-align:
+    left;
+}
+
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.package-price {
+  display:
+    flex;
+
+  flex-direction:
+    column;
+}
+
+
+.package-price span {
+  display:
+    block;
+
+  margin-bottom:
+    3px;
+
+  color:
+    #666;
+
+  font-size:
+    0.85rem;
+
+  line-height:
+    1;
+}
+
+
+.package-price strong {
+  color:
+    #087d20;
+
+  font-size:
+    1.5rem;
+
+  font-weight:
+    900;
+
+  line-height:
+    1.1;
+
+  white-space:
+    nowrap;
+}
+
+
+/* =========================================================
+   BOOK BUTTON
+========================================================= */
+
+.book-now-btn {
+  display:
+    inline-flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  gap:
+    9px;
+
+  min-width:
+    145px;
+
+  height:
+    48px;
+
+  padding:
+    0 17px;
+
+  border-radius:
+    999px;
+
+  background:
+    #087d20;
+
+  color:
+    white;
+
+  text-decoration:
+    none;
+
+  font-size:
+    0.86rem;
+
+  font-weight:
+    800;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+.book-now-btn svg {
+  font-size:
+    0.75rem;
+
+  transition:
+    transform 0.3s ease;
+}
+
+
+.book-now-btn:hover {
+  background:
+    #056617;
+
+  color:
+    white;
+
+  transform:
+    translateY(-2px);
+
+  box-shadow:
+    0 8px 18px rgba(8,125,32,0.2);
+}
+
+
+.book-now-btn:hover svg {
+  transform:
+    translateX(4px);
+}
+
+
+/* =========================================================
+   BOTTOM CTA
+========================================================= */
+
+.packages-cta {
+  position:
+    relative;
+
+  z-index:
+    3;
+
+  display:
+    flex;
+
+  justify-content:
+    center;
+
+  margin-top:
+    38px;
+}
+
+
+.view-packages-btn {
+  display:
+    inline-flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  gap:
+    17px;
+
+  min-width:
+    390px;
+
+  height:
+    62px;
+
+  padding:
+    0 30px;
+
+  border:
+    1.5px solid #087d20;
+
+  border-radius:
+    999px;
+
+  background:
+    rgba(255,255,255,0.6);
+
+  color:
+    #087d20;
+
+  text-decoration:
+    none;
+
+  font-size:
+    1rem;
+
+  font-weight:
+    700;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+
+.view-packages-btn svg:first-child {
+  font-size:
+    1rem;
+}
+
+
+.view-packages-btn svg:last-child {
+  font-size:
+    0.85rem;
+
+  transition:
+    transform 0.3s ease;
+}
+
+
+.view-packages-btn:hover {
+  background:
+    #087d20;
+
+  color:
+    white;
+
+  transform:
+    translateY(-3px);
+}
+
+
+.view-packages-btn:hover svg:last-child {
+  transform:
+    translateX(4px);
+}
+
+
+/* =========================================================
+   LARGE TABLETS
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .tour-packages {
+    padding:
+      65px 4% 70px;
+  }
+
+
+  .packages-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+
+    max-width:
+      820px;
+  }
+
+
+  .package-card:last-child {
+    grid-column:
+      1 / -1;
+
+    max-width:
+      395px;
+
+    margin:
+      0 auto;
+
+    width:
+      100%;
+  }
+}
+
+
+/* =========================================================
+   TABLETS
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .packages-header h2 {
+    font-size:
+      4rem;
+
+    letter-spacing:
+      -2px;
+  }
+
+
+  .packages-script {
+    font-size:
+      2.3rem;
+  }
+
+
+  .packages-header p {
+    font-size:
+      0.95rem;
+  }
+
+
+  .package-image {
+    height:
+      255px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .tour-packages {
+    padding:
+      60px 18px 65px;
+  }
+
+
+  .packages-leaf-left {
+    width:
+      90px;
+
+    height:
+      90px;
+
+    top:
+      -20px;
+
+    left:
+      -25px;
+  }
+
+
+  .packages-dots {
+    width:
+      120px;
+
+    height:
+      120px;
+
+    background-size:
+      13px 13px;
+  }
+
+
+  .packages-header {
+    margin-bottom:
+      30px;
+  }
+
+
+  .packages-script {
+    font-size:
+      2rem;
+  }
+
+
+  .packages-script::after {
+    display:
+      none;
+  }
+
+
+  .packages-header h2 {
+    font-size:
+      2.7rem;
+
+    letter-spacing:
+      -1.5px;
+  }
+
+
+  .packages-header p {
+    margin-top:
+      15px;
+
+    font-size:
+      0.88rem;
+
+    line-height:
+      1.6;
+  }
+
+
+  .desktop-break {
+    display:
+      none;
+  }
+
+
+  .packages-divider {
+    gap:
+      11px;
+
+    margin-top:
+      17px;
+  }
+
+
+  .packages-divider span {
+    width:
+      55px;
+  }
+
+
+  .packages-grid {
+    grid-template-columns:
+      1fr;
+
+    gap:
+      22px;
+
+    max-width:
+      430px;
+  }
+
+
+  .package-card:last-child {
+    grid-column:
+      auto;
+
+    max-width:
+      none;
+  }
+
+
+  .package-image {
+    height:
+      240px;
+  }
+
+
+  .days-badge {
+    top:
+      16px;
+
+    left:
+      16px;
+
+    padding:
+      9px 14px;
+  }
+
+
+  .days-badge span {
+    font-size:
+      0.8rem;
+  }
+
+
+  .package-body {
+    padding:
+      43px 20px 20px;
+  }
+
+
+  .package-icon {
+    width:
+      68px;
+
+    height:
+      68px;
+
+    top:
+      -35px;
+
+    font-size:
+      1.25rem;
+  }
+
+
+  .package-body h3 {
+    font-size:
+      1.55rem;
+  }
+
+
+  .package-body p {
+    font-size:
+      0.82rem;
+  }
+
+
+  .package-price strong {
+    font-size:
+      1.3rem;
+  }
+
+
+  .book-now-btn {
+    min-width:
+      125px;
+
+    height:
+      44px;
+
+    font-size:
+      0.78rem;
+  }
+
+
+  .view-packages-btn {
+    width:
+      100%;
+
+    min-width:
+      0;
+
+    height:
+      56px;
+
+    padding:
+      0 18px;
+
+    gap:
+      11px;
+
+    font-size:
+      0.85rem;
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .tour-packages {
+    padding-left:
+      14px;
+
+    padding-right:
+      14px;
+  }
+
+
+  .packages-header h2 {
+    font-size:
+      2.35rem;
+  }
+
+
+  .packages-script {
+    font-size:
+      1.8rem;
+  }
+
+
+  .package-image {
+    height:
+      220px;
+  }
+
+
+  .package-body {
+    padding-left:
+      16px;
+
+    padding-right:
+      16px;
+  }
+
+
+  .package-body h3 {
+    font-size:
+      1.4rem;
+  }
+
+
+  .package-body p {
+    font-size:
+      0.78rem;
+  }
+
+
+  .package-footer {
+    gap:
+      8px;
+  }
+
+
+  .package-price strong {
+    font-size:
+      1.15rem;
+  }
+
+
+  .book-now-btn {
+    min-width:
+      110px;
+
+    padding:
+      0 12px;
+
+    font-size:
+      0.72rem;
+  }
+}

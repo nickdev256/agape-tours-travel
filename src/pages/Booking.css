@@ -1,0 +1,582 @@
+/* ==================================================
+GOOGLE FONTS
+================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* ==================================================
+ROOT VARIABLES
+================================================== */
+
+:root{
+--green:#0d5c1d;
+--green-dark:#083b10;
+--gold:#d4a53a;
+
+--cream:#faf8f2;
+--white:#ffffff;
+
+--text:#2d2d2d;
+--text-light:#666;
+
+--border:#ddd2bd;
+
+--shadow:
+0 15px 40px rgba(0,0,0,.08);
+
+--radius-sm:12px;
+--radius-md:20px;
+--radius-lg:30px;
+
+--container:1400px;
+}
+
+/* ==================================================
+RESET
+================================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:var(--cream);
+color:var(--text);
+}
+
+img{
+width:100%;
+display:block;
+}
+
+a{
+text-decoration:none;
+}
+
+button{
+border:none;
+cursor:pointer;
+}
+
+/* ==================================================
+PAGE WRAPPER
+================================================== */
+
+.booking-page{
+overflow:hidden;
+}
+
+/* ==================================================
+HERO SECTION
+================================================== */
+
+.booking-hero{
+position:relative;
+min-height:650px;
+
+display:flex;
+align-items:center;
+
+background-size:cover;
+background-position:center;
+}
+
+.booking-overlay{
+position:absolute;
+inset:0;
+
+background:
+linear-gradient(
+90deg,
+rgba(0,40,0,.92) 0%,
+rgba(0,50,0,.75) 35%,
+rgba(0,0,0,.15) 100%
+);
+}
+
+.booking-hero-content{
+position:relative;
+z-index:2;
+
+width:90%;
+max-width:var(--container);
+margin:auto;
+
+color:white;
+}
+
+.hero-tag{
+color:var(--gold);
+
+font-size:14px;
+font-weight:700;
+
+letter-spacing:3px;
+text-transform:uppercase;
+}
+
+.booking-hero-content h1{
+margin:20px 0;
+
+font-family:'Cormorant Garamond',serif;
+font-size:7rem;
+line-height:.9;
+}
+
+.booking-hero-content p{
+color:var(--gold);
+
+font-family:'Cormorant Garamond',serif;
+font-style:italic;
+font-size:2rem;
+}
+
+/* ==================================================
+BOOKING SECTION
+================================================== */
+
+.booking-section{
+position:relative;
+z-index:5;
+
+width:90%;
+max-width:var(--container);
+
+margin:-80px auto 100px;
+
+display:grid;
+grid-template-columns:380px 1fr;
+gap:50px;
+}
+
+/* ==================================================
+LEFT INFO PANEL
+================================================== */
+
+.booking-info{
+padding-top:30px;
+}
+
+.section-mini-title{
+color:var(--gold);
+
+font-size:14px;
+font-weight:700;
+
+letter-spacing:2px;
+}
+
+.booking-info h2{
+margin:20px 0;
+
+font-family:'Cormorant Garamond',serif;
+font-size:4rem;
+line-height:1;
+
+color:#18381d;
+}
+
+.booking-info p{
+margin-bottom:30px;
+
+line-height:1.9;
+color:var(--text-light);
+}
+
+.booking-info ul{
+list-style:none;
+}
+
+.booking-info li{
+display:flex;
+align-items:center;
+gap:12px;
+
+margin-bottom:18px;
+
+font-weight:500;
+}
+
+.booking-info li svg{
+color:var(--green);
+}
+
+/* ==================================================
+HELP CARD
+================================================== */
+
+.help-card{
+margin-top:40px;
+
+background:#f4f1e8;
+
+padding:35px;
+border-radius:24px;
+}
+
+.help-card h3{
+margin-bottom:10px;
+
+font-family:'Cormorant Garamond',serif;
+font-size:2.3rem;
+
+color:var(--green-dark);
+}
+
+.help-card span{
+display:flex;
+align-items:center;
+gap:12px;
+
+margin-top:15px;
+}
+
+.help-card svg{
+color:var(--green);
+}
+
+/* ==================================================
+BOOKING FORM CARD
+================================================== */
+
+.booking-form-card{
+background:var(--white);
+
+padding:50px;
+border-radius:var(--radius-lg);
+
+box-shadow:var(--shadow);
+}
+
+.form-top{
+margin-bottom:30px;
+}
+
+.form-tag{
+color:var(--gold);
+
+font-size:14px;
+font-weight:700;
+
+letter-spacing:2px;
+}
+
+.booking-form-card h2{
+margin:15px 0;
+
+font-family:'Cormorant Garamond',serif;
+font-size:4rem;
+
+color:#17371c;
+}
+
+.booking-form-card form{
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.double{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+}
+
+/* ==================================================
+FORM ELEMENTS
+================================================== */
+
+.booking-form-card input,
+.booking-form-card select,
+.booking-form-card textarea{
+width:100%;
+
+padding:18px 20px;
+
+border:1px solid var(--border);
+border-radius:var(--radius-sm);
+
+outline:none;
+
+font-size:16px;
+font-family:inherit;
+}
+
+.booking-form-card textarea{
+resize:none;
+}
+
+.booking-form-card input:focus,
+.booking-form-card select:focus,
+.booking-form-card textarea:focus{
+border-color:var(--green);
+}
+
+/* ==================================================
+FORM BUTTON
+================================================== */
+
+.booking-form-card button{
+height:70px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+
+background:var(--green);
+
+color:white;
+
+font-size:18px;
+font-weight:700;
+
+border-radius:var(--radius-sm);
+
+transition:.3s;
+}
+
+.booking-form-card button:hover{
+background:var(--green-dark);
+transform:translateY(-3px);
+}
+
+/* ==================================================
+SECTION TITLES
+================================================== */
+
+.section-heading{
+position:relative;
+
+margin-bottom:50px;
+
+text-align:center;
+
+color:var(--green);
+
+font-size:15px;
+font-weight:700;
+
+letter-spacing:3px;
+}
+
+/* ==================================================
+WHY BOOK
+================================================== */
+
+.why-book-grid{
+width:90%;
+max-width:var(--container);
+
+margin:0 auto 100px;
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.why-book-card{
+background:white;
+
+padding:40px 25px;
+
+text-align:center;
+
+border-radius:24px;
+box-shadow:var(--shadow);
+}
+
+.why-book-card svg{
+width:85px;
+height:85px;
+
+padding:20px;
+
+color:white;
+background:var(--green);
+
+border-radius:50%;
+
+margin-bottom:20px;
+}
+
+.why-book-card h3{
+margin-bottom:10px;
+
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+}
+
+/* ==================================================
+DESTINATIONS
+================================================== */
+
+.destinations-grid{
+width:90%;
+max-width:var(--container);
+
+margin:0 auto 100px;
+
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:20px;
+}
+
+.destination-card{
+overflow:hidden;
+
+background:white;
+
+border-radius:20px;
+box-shadow:var(--shadow);
+
+transition:.3s;
+}
+
+.destination-card:hover{
+transform:translateY(-10px);
+}
+
+.destination-card img{
+height:220px;
+object-fit:cover;
+}
+
+.destination-content{
+padding:20px;
+}
+
+.destination-content h3{
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+}
+
+.destination-content p{
+color:var(--text-light);
+}
+
+.stars{
+margin-top:10px;
+color:var(--gold);
+}
+
+/* ==================================================
+CTA SECTION
+================================================== */
+
+.booking-cta{
+width:90%;
+max-width:var(--container);
+
+margin:0 auto 100px;
+
+min-height:250px;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:0 80px;
+
+border-radius:30px;
+
+background:
+linear-gradient(
+rgba(0,40,0,.85),
+rgba(0,40,0,.65)
+),
+url("../assets/images/cta-bg.jpg");
+
+background-size:cover;
+background-position:center;
+}
+
+.booking-cta h2{
+color:white;
+
+font-family:'Cormorant Garamond',serif;
+font-size:4rem;
+}
+
+.booking-cta p{
+color:var(--gold);
+
+font-family:'Cormorant Garamond',serif;
+font-style:italic;
+font-size:1.8rem;
+}
+
+.cta-btn{
+display:flex;
+align-items:center;
+gap:12px;
+
+padding:20px 45px;
+
+border-radius:50px;
+
+background:var(--green);
+
+color:white;
+font-weight:700;
+}
+
+/* ==================================================
+RESPONSIVE
+================================================== */
+
+@media (max-width:1200px){
+
+.booking-section{
+grid-template-columns:1fr;
+}
+
+.why-book-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.destinations-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media (max-width:768px){
+
+.booking-hero-content h1{
+font-size:4rem;
+}
+
+.double{
+grid-template-columns:1fr;
+}
+
+.why-book-grid,
+.destinations-grid{
+grid-template-columns:1fr;
+}
+
+.booking-cta{
+flex-direction:column;
+text-align:center;
+
+
+gap:30px;
+
+padding:50px 25px;
+
+
+}
+
+.booking-cta h2{
+font-size:3rem;
+}
+
+}

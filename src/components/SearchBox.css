@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Great+Vibes&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.search-section{
+  position:relative;
+
+  padding:120px 5% 180px;
+
+  overflow:hidden;
+
+ background:
+linear-gradient(
+rgba(250,248,242,.92),
+rgba(250,248,242,.92)
+),
+url("../assets/images/search-bg.jpg");
+
+  background-size:cover;
+  background-position:center;
+}
+
+/* =======================
+   HEADER
+======================= */
+
+.search-header{
+  text-align:center;
+  margin-bottom:60px;
+  position:relative;
+  z-index:2;
+}
+
+.search-tag{
+  display:block;
+
+  font-family:"Great Vibes",cursive;
+  font-size:3.2rem;
+
+  color:#e79d18;
+
+  margin-bottom:15px;
+}
+
+.search-header h2{
+  font-size:6rem;
+  font-weight:900;
+
+  line-height:.9;
+
+  letter-spacing:-3px;
+
+  margin-bottom:20px;
+}
+
+.search-header h2 span{
+  color:#118b20;
+}
+
+.search-header p{
+  font-size:1.2rem;
+  color:#666;
+}
+
+.search-divider{
+  margin-top:25px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:18px;
+}
+
+.search-divider span{
+  width:120px;
+  height:2px;
+
+  background:#7fbf58;
+}
+
+.search-divider svg{
+  color:#118b20;
+  font-size:1.5rem;
+}
+
+/* =======================
+   SEARCH CARD
+======================= */
+
+.search-card{
+  max-width:1400px;
+  margin:auto;
+
+  background:white;
+
+  border-radius:35px;
+
+  padding:30px;
+
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr auto;
+
+  gap:20px;
+
+  box-shadow:
+  0 25px 70px rgba(0,0,0,.08);
+
+  position:relative;
+  z-index:2;
+}
+
+.search-input{
+  display:flex;
+  align-items:center;
+
+  gap:18px;
+
+  padding:22px;
+
+  border:2px solid #ececec;
+
+  border-radius:22px;
+}
+
+.search-icon{
+  width:68px;
+  height:68px;
+
+  border-radius:50%;
+
+  background:#eef7e8;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:#118b20;
+
+  font-size:1.5rem;
+}
+
+.search-input label{
+  display:block;
+
+  text-transform:uppercase;
+
+  font-size:.9rem;
+  font-weight:800;
+
+  color:#118b20;
+
+  margin-bottom:8px;
+}
+
+.search-input input,
+.search-input select{
+  border:none;
+  outline:none;
+
+  background:transparent;
+
+  width:100%;
+
+  font-size:1.15rem;
+  font-weight:600;
+}
+
+.search-btn{
+  border:none;
+
+  min-width:230px;
+
+  background:linear-gradient(
+    135deg,
+    #1da128,
+    #0c6b17
+  );
+
+  color:white;
+
+  border-radius:22px;
+
+  font-size:1.15rem;
+  font-weight:800;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  gap:12px;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.search-btn:hover{
+  transform:translateY(-4px);
+}
+
+/* =======================
+   FEATURES
+======================= */
+
+.search-features{
+  max-width:1400px;
+
+  margin:60px auto 0;
+
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+
+  gap:30px;
+
+  position:relative;
+  z-index:2;
+}
+
+.feature{
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+}
+
+.feature-icon{
+  width:72px;
+  height:72px;
+
+  flex-shrink:0;
+
+  border-radius:50%;
+
+  background:#eef7e8;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:#118b20;
+
+  font-size:1.8rem;
+}
+
+.feature h4{
+  font-size:1.25rem;
+  margin-bottom:10px;
+}
+
+.feature p{
+  color:#666;
+  line-height:1.6;
+}
+
+/* =======================
+   BOTTOM WAVE
+======================= */
+
+.bottom-wave{
+  position:absolute;
+
+  left:0;
+  bottom:0;
+
+  width:100%;
+  height:130px;
+
+  background:#0d6a1f;
+
+  border-top-left-radius:50% 100px;
+  border-top-right-radius:50% 100px;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media(max-width:1200px){
+
+  .search-card{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .search-btn{
+    height:80px;
+  }
+
+  .search-features{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .search-header h2{
+    font-size:4.5rem;
+  }
+}
+
+@media(max-width:768px){
+
+  .search-section{
+    padding:90px 20px 140px;
+  }
+
+  .search-card{
+    grid-template-columns:1fr;
+  }
+
+  .search-features{
+    grid-template-columns:1fr;
+  }
+
+  .search-header h2{
+    font-size:3rem;
+  }
+
+  .search-tag{
+    font-size:2.3rem;
+  }
+}

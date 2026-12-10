@@ -1,0 +1,483 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.packages-page{
+  background:#faf8f2;
+  min-height:100vh;
+  font-family:"Montserrat",sans-serif;
+  overflow:hidden;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.packages-hero{
+  position:relative;
+  min-height:70vh;
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  display:flex;
+  align-items:center;
+
+  overflow:hidden;
+}
+
+.hero-overlay{
+  position:absolute;
+  inset:0;
+
+  background:
+  linear-gradient(
+    90deg,
+    rgba(0,45,25,.95) 0%,
+    rgba(0,45,25,.85) 30%,
+    rgba(0,45,25,.35) 60%,
+    rgba(0,0,0,.05) 100%
+  );
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+
+  width:90%;
+  max-width:1300px;
+
+  margin:auto;
+
+  color:white;
+}
+
+.hero-content span{
+  display:inline-block;
+
+  color:#d9b25c;
+
+  font-size:1rem;
+  font-weight:700;
+
+  letter-spacing:2px;
+
+  margin-bottom:15px;
+
+  position:relative;
+}
+
+.hero-content span::after{
+  content:"";
+
+  width:140px;
+  height:2px;
+
+  background:#d9b25c;
+
+  position:absolute;
+
+  left:0;
+  bottom:-10px;
+}
+
+.hero-content h1{
+  font-family:"Cormorant Garamond",serif;
+
+  font-size:7rem;
+  font-weight:700;
+
+  line-height:.85;
+
+  margin:35px 0 20px;
+
+  color:white;
+}
+
+.hero-content p{
+  font-family:"Cormorant Garamond",serif;
+
+  color:#d9b25c;
+
+  font-size:2rem;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.packages-heading{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  gap:25px;
+
+  margin:55px auto 45px;
+}
+
+.heading-line{
+  width:150px;
+  height:2px;
+
+  background:#d9b25c;
+}
+
+.packages-heading h2{
+  font-family:"Cormorant Garamond",serif;
+
+  font-size:3rem;
+  font-weight:700;
+
+  color:#14351c;
+
+  letter-spacing:4px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.packages-grid{
+  width:90%;
+  max-width:1300px;
+
+  margin:0 auto 100px;
+
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+
+  gap:30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.package-card{
+  background:white;
+
+  border-radius:22px;
+
+  overflow:hidden;
+
+  box-shadow:
+  0 10px 35px rgba(0,0,0,.08);
+
+  transition:.4s ease;
+}
+
+.package-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 20px 45px rgba(0,0,0,.12);
+}
+
+.package-image{
+  height:230px;
+  overflow:hidden;
+}
+
+.package-image img{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+
+  transition:.6s;
+}
+
+.package-card:hover img{
+  transform:scale(1.08);
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.package-content{
+  position:relative;
+
+  padding:55px 25px 30px;
+
+  text-align:center;
+}
+
+.package-icon{
+  position:absolute;
+
+  top:-36px;
+  left:50%;
+
+  transform:translateX(-50%);
+
+  width:72px;
+  height:72px;
+
+  border-radius:50%;
+
+  background:#004b23;
+
+  border:4px solid #d9b25c;
+
+  color:white;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:1.6rem;
+}
+
+.package-content h3{
+  font-family:"Cormorant Garamond",serif;
+
+  font-size:2.3rem;
+  font-weight:700;
+
+  color:#14351c;
+
+  margin-bottom:10px;
+}
+
+.duration{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  gap:8px;
+
+  color:#666;
+
+  margin-bottom:15px;
+
+  font-size:1rem;
+}
+
+.duration svg{
+  color:#d9b25c;
+}
+
+.price{
+  font-size:2rem;
+  font-weight:900;
+
+  color:#14351c;
+
+  margin-bottom:25px;
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.package-features{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+
+  gap:15px;
+
+  margin-bottom:30px;
+}
+
+.package-features div{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  gap:8px;
+
+  color:#14351c;
+
+  font-size:.9rem;
+}
+
+.package-features svg{
+  color:#0c5a2a;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.book-btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  gap:10px;
+
+  width:190px;
+  height:50px;
+
+  margin:auto;
+
+  border-radius:999px;
+
+  background:#004b23;
+
+  color:#f7c948;
+
+  text-decoration:none;
+
+  font-weight:700;
+
+  transition:.3s;
+}
+
+.book-btn:hover{
+  background:#118b20;
+  color:white;
+}
+
+/* =========================
+   CTA SECTION
+========================= */
+
+.packages-cta{
+  width:90%;
+  max-width:1300px;
+
+  margin:0 auto 100px;
+
+  background:
+  linear-gradient(
+    rgba(0,45,25,.85),
+    rgba(0,45,25,.85)
+  ),
+  url("../assets/images/packages-hero.jpg");
+
+  background-size:cover;
+  background-position:center;
+
+  border-radius:30px;
+
+  padding:70px;
+
+  text-align:center;
+
+  color:white;
+}
+
+.packages-cta h2{
+  font-family:"Cormorant Garamond",serif;
+
+  font-size:3.5rem;
+
+  margin-bottom:15px;
+}
+
+.packages-cta p{
+  font-size:1.1rem;
+
+  opacity:.9;
+
+  margin-bottom:30px;
+}
+
+.cta-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+
+  gap:10px;
+
+  width:220px;
+  height:58px;
+
+  border-radius:999px;
+
+  background:#d9b25c;
+
+  color:#14351c;
+
+  text-decoration:none;
+
+  font-weight:800;
+
+  transition:.3s;
+}
+
+.cta-btn:hover{
+  background:white;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+  .packages-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .hero-content h1{
+    font-size:5rem;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .packages-grid{
+    grid-template-columns:1fr;
+  }
+
+  .packages-heading{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .heading-line{
+    width:90px;
+  }
+
+  .packages-heading h2{
+    font-size:2rem;
+    text-align:center;
+  }
+
+  .hero-content h1{
+    font-size:3.8rem;
+  }
+
+  .hero-content p{
+    font-size:1.3rem;
+  }
+
+  .packages-cta{
+    padding:50px 25px;
+  }
+
+  .packages-cta h2{
+    font-size:2.4rem;
+  }
+
+}
+
+@media(max-width:500px){
+
+  .hero-content h1{
+    font-size:3rem;
+  }
+
+  .hero-content p{
+    font-size:1.1rem;
+  }
+
+  .package-content h3{
+    font-size:1.9rem;
+  }
+
+  .package-features{
+    grid-template-columns:1fr;
+  }
+
+}
